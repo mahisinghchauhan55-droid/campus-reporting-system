@@ -1,0 +1,267 @@
+/* ==========================================================================
+   Campus Reporting System - Dashboard & Management Stylesheet
+   ========================================================================== */
+
+.dashboard-container {
+    padding: 28px 20px;
+}
+
+.dashboard-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.dashboard-header h1 {
+    margin: 0 0 4px;
+    font-size: 1.6rem;
+    color: var(--primary);
+}
+
+.dashboard-subtitle {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* Summary Stat Cards */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 26px;
+}
+
+.stats-grid-5 {
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.stat-card {
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+    border-top: 3px solid var(--primary);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+}
+
+.stat-card.stat-pending {
+    border-top-color: #d97706;
+}
+
+.stat-card.stat-progress {
+    border-top-color: var(--accent);
+}
+
+.stat-card.stat-resolved {
+    border-top-color: #16a34a;
+}
+
+.stat-card.stat-rejected {
+    border-top-color: #dc2626;
+}
+
+.stat-label {
+    display: block;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+}
+
+.stat-value {
+    display: block;
+    font-size: 1.85rem;
+    font-weight: 700;
+    color: var(--primary);
+    line-height: 1.2;
+}
+
+/* Filter Bar */
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding: 16px;
+    background-color: #f8fafc;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+}
+
+.filter-field {
+    flex: 1;
+    min-width: 180px;
+}
+
+.filter-field label {
+    display: block;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 5px;
+}
+
+.filter-actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* Card Section Header */
+.card-header-flex {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.card-header-flex h2 {
+    margin: 0;
+    font-size: 1.18rem;
+    color: var(--primary);
+}
+
+/* Complaint Details Layout */
+.details-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 22px;
+    align-items: start;
+}
+
+.meta-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 18px;
+}
+
+.meta-table th,
+.meta-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border-color);
+    text-align: left;
+    font-size: 0.94rem;
+}
+
+.meta-table th {
+    width: 170px;
+    color: var(--text-muted);
+    font-weight: 600;
+    background-color: #f8fafc;
+}
+
+.description-box {
+    background-color: #f8fafc;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    padding: 16px;
+    margin-bottom: 18px;
+    white-space: pre-line;
+}
+
+.complaint-image-box {
+    margin-top: 16px;
+}
+
+.complaint-image-box img {
+    max-height: 360px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    padding: 4px;
+    background: #ffffff;
+}
+
+/* Complaint Status History Timeline */
+.history-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.history-item {
+    border-left: 3px solid var(--accent);
+    padding: 10px 14px;
+    margin-bottom: 14px;
+    background-color: #f8fafc;
+    border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.history-item:last-child {
+    margin-bottom: 0;
+}
+
+.history-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.history-status-change {
+    font-weight: 600;
+    color: var(--primary);
+    margin-bottom: 4px;
+    font-size: 0.93rem;
+}
+
+.history-remark {
+    margin: 0;
+    font-size: 0.92rem;
+    color: var(--text-main);
+}
+
+/* Profile Grid */
+.profile-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    align-items: start;
+}
+
+/* Image Preview */
+.image-preview-wrap {
+    margin-top: 10px;
+    display: none;
+}
+
+.image-preview-wrap img {
+    max-width: 240px;
+    max-height: 180px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    padding: 3px;
+}
+
+@media (max-width: 960px) {
+    .stats-grid,
+    .stats-grid-5 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .details-grid,
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 540px) {
+    .stats-grid,
+    .stats-grid-5 {
+        grid-template-columns: 1fr;
+    }
+
+    .meta-table th {
+        width: 120px;
+    }
+}
